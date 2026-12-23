@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 32
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d91b4ce62d54b1aa37f41e1c91b0044, type: 3}
+  m_Name: Wave_03
+  m_EditorClassIdentifier: Assembly-CSharp::ChronoLoop.Data.WaveConfigSO
+  wave: 3
+  bossWave: 0
+  spawns:
+  - enemy: {fileID: 11400000, guid: 1e6284799be37ae4eb2e713d0701f90b, type: 2}
+    count: 4
+    delay: 0.5
+    interval: 1
+    hpMultiplier: 1
+  - enemy: {fileID: 11400000, guid: 3024ffb9cfda62742a939c17f691c5a4, type: 2}
+    count: 2
+    delay: 2
+    interval: 2.5
+    hpMultiplier: 1
+  - enemy: {fileID: 11400000, guid: bc4b0495e1b77f847be673fadb2a0ab6, type: 2}
+    count: 6
+    delay: 2
+    interval: 0.45
+    hpMultiplier: 1

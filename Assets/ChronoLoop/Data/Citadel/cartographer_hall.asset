@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 32
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e686b9444cf5bbd4ea5420a9c9e585b0, type: 3}
+  m_Name: cartographer_hall
+  m_EditorClassIdentifier: Assembly-CSharp::ChronoLoop.Data.CitadelBuildingDefinition
+  buildingId: cartographer_hall
+  displayName: Cartographer's Hall
+  description: Cards arrive faster, more of the road is laid for you, and stronger
+    cards (Ruins, Chrono Rift, Mana Well) join the deck.
+  color: {r: 0.4, g: 0.9, b: 0.55, a: 1}
+  maximumLevel: 5
+  upgradeCosts: 02000000030000000500000008000000
+  effects:
+  - type: 12
+    perLevel: 0.25
+  - type: 13
+    perLevel: 5
+  unlockCardIdsAtMaximumLevel: []

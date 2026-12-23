@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 32
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e686b9444cf5bbd4ea5420a9c9e585b0, type: 3}
+  m_Name: time_altar
+  m_EditorClassIdentifier: Assembly-CSharp::ChronoLoop.Data.CitadelBuildingDefinition
+  buildingId: time_altar
+  displayName: Altar of Time
+  description: 'Tames entropy: less of it is carried into the next loop and more
+    towers become heirlooms.'
+  color: {r: 0.75, g: 0.35, b: 1, a: 1}
+  maximumLevel: 5
+  upgradeCosts: 02000000030000000500000008000000
+  effects:
+  - type: 6
+    perLevel: 0.5
+  - type: 7
+    perLevel: 15
+  - type: 8
+    perLevel: 1
+  unlockCardIdsAtMaximumLevel: []

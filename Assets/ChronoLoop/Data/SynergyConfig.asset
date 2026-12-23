@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 32
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b6c8f832160125478bef130e4f29e59, type: 3}
+  m_Name: SynergyConfig
+  m_EditorClassIdentifier: Assembly-CSharp::ChronoLoop.Data.SynergyConfigSO
+  groveClusterThreshold: 3
+  groveRadius: 1
+  groveRangeBonus: 0.2
+  groveRangePerExtraForest: 0.03
+  groveRangeBonusMax: 0.35
+  crystalClusterThreshold: 2
+  crystalRadius: 2
+  crystalDamageBonus: 0.2
+  crystalDamagePerExtraCrystal: 0.05
+  crystalDamageBonusMax: 0.4
+  marshClusterThreshold: 2
+  marshRadius: 1
+  marshBurnPerSecond: 3
+  marshSlow: 0.15
+  ruinsRadius: 2
+  ruinsRatePerRuin: 0.12
+  ruinsMaxCounted: 3
+  mountainRadius: 1
+  mountainDamagePerMountain: 0.15
+  mountainMaxCounted: 2
+  convergenceMinSynergies: 3
+  convergenceDamageBonus: 0.1
+  maxRangeBonus: 0.45
+  maxDamageBonus: 0.6
+  maxRateBonus: 0.45
+  maxStructureManaPerSecond: 2

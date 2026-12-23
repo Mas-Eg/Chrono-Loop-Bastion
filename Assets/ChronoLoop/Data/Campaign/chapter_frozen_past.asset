@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 32
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1c2b3d4e5f6478899aabbccddeeff05, type: 3}
+  m_Name: chapter_frozen_past
+  m_EditorClassIdentifier: Assembly-CSharp::ChronoLoop.Campaign.ChapterDefinition
+  chapterId: chapter_frozen_past
+  displayName: "\u0417\u0430\u043C\u0451\u0440\u0437\u0448\u0435\u0435 \u043F\u0440\u043E\u0448\u043B\u043E\u0435"
+  synopsis: 
+  unlockedByDefault: 0
+  minimumLoops: 2
+  minimumBossVictories: 0
+  requiredLoreIds: []
+  requiredChapterIds: []

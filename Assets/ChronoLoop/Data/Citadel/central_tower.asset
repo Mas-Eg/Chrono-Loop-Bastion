@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 32
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e686b9444cf5bbd4ea5420a9c9e585b0, type: 3}
+  m_Name: central_tower
+  m_EditorClassIdentifier: Assembly-CSharp::ChronoLoop.Data.CitadelBuildingDefinition
+  buildingId: central_tower
+  displayName: Central Tower
+  description: 'The Citadel''s own keep: more hit points and, from level 2, a cannon
+    that fires at enemies close to it.'
+  color: {r: 0.95, g: 0.45, b: 0.3, a: 1}
+  maximumLevel: 5
+  upgradeCosts: 02000000030000000500000008000000
+  effects:
+  - type: 0
+    perLevel: 5
+  - type: 1
+    perLevel: 6
+  unlockCardIdsAtMaximumLevel: []

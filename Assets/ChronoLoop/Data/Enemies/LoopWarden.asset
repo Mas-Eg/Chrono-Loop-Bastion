@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 32
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f79da6c5a1e94f738a0acfe1b8a30033, type: 3}
+  m_Name: LoopWarden
+  m_EditorClassIdentifier: Assembly-CSharp::ChronoLoop.Data.EnemyDataSO
+  id: enemy_loop_warden
+  displayName: Warden of the Loop
+  hp: 600
+  speed: 0.7
+  physicalArmor: 4
+  magicalArmor: 4
+  goldReward: 120
+  movement: 0
+  prefab: {fileID: 6432773715650955287, guid: b4f0b859863581b458ae228595f4884f, type: 3}
+  leakDamage: 10
+  regenPerSecond: 0
+  controlResistance: 0.6
+  flightHeight: 1.2
+  enrageHealthFraction: 0.5
+  enrageSpeedMultiplier: 1.4
+  isBoss: 1
+  visualScale: 2.2
+  tint: {r: 0.85, g: 0.2, b: 0.25, a: 1}

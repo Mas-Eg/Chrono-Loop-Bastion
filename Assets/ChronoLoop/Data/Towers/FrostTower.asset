@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 32
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1cb3f0d9c764e9d8aa8d65b4e6f0022, type: 3}
+  m_Name: FrostTower
+  m_EditorClassIdentifier: Assembly-CSharp::ChronoLoop.Data.TowerDataSO
+  id: tower_frost
+  displayName: Frost Tower
+  attackType: 1
+  buildCost: 50
+  upgradeCost: 60
+  damage: 4
+  attacksPerSecond: 1
+  range: 3.4
+  prefab: {fileID: 4814140183114437194, guid: fee8d35aa8f173a4b8b6ec6950a4da04, type: 3}
+  projectilePrefab: {fileID: 0}
+  nextTier: {fileID: 11400000, guid: 840dad93c08eac942ac50ceddc855ee9, type: 2}
+  targeting: 0
+  canTargetAir: 1
+  projectileSpeed: 8
+  splashRadius: 0
+  armorPenetration: 0
+  statusEffect: 1
+  statusMagnitude: 0.4
+  statusDuration: 2
+  tint: {r: 0.35, g: 0.68, b: 1, a: 1}
+  projectileColor: {r: 0.6, g: 0.85, b: 1, a: 1}

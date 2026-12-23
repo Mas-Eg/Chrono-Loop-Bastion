@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: ending_new_dawn_legacy.asset
+  m_EditorClassIdentifier: Assembly-CSharp:ChronoLoop.Campaign:EndingDefinition
+  endingId: ending_new_dawn
+  displayName: "\u041D\u043E\u0432\u044B\u0439 \u0440\u0430\u0441\u0441\u0432\u0435\u0442"
+  description: 
+  minimumLoops: 5
+  minimumBossVictories: 0
+  requiredLoreIds:
+  - lore_the_citadel_remembers
+  requiredCompletedChapterIds:
+  - chapter_last_iteration
